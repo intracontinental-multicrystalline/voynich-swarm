@@ -2,14 +2,23 @@
   "folio": "f89r1",
   "canvas": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006233",
   "blind": true,
-  "statement": "Blind annotation of the middle leaf of the 88v and 89r canvas, with three rows of plants and three vessels. Loci follow the left-to-right transcription order within each row.",
+  "statement": "Blind inventory from the Yale colour scan and ZL locus identifiers. The folio is the second panel from the left. The mid-left striped root and neighbouring pale branching strands may be connected; they are recorded separately because the nearby labels appear distinct. The lower vessel is counted as one connected assembly.",
   "objects": [
+    {
+      "id": "top-jar",
+      "kind": "jar",
+      "features": {
+        "colour": "mixed",
+        "description": "Tall narrow vessel on a pale foot, with red bands and pale tiered body."
+      },
+      "label": "f89r1.1"
+    },
     {
       "id": "top-1",
       "kind": "plant",
       "features": {
-        "position": "top-1",
-        "note": "Top left plant with thick tan curved root and green foliage."
+        "colour": "mixed",
+        "description": "Bulbous tan root curling rightwards with pale stems and green leaf at top."
       },
       "label": "f89r1.2"
     },
@@ -17,8 +26,8 @@
       "id": "top-2",
       "kind": "plant",
       "features": {
-        "position": "top-2",
-        "note": "Small forked tan root with long green leaves."
+        "colour": "mixed",
+        "description": "Small rounded root with a pair of long curved rootlets and several narrow green leaves."
       },
       "label": "f89r1.3"
     },
@@ -26,8 +35,8 @@
       "id": "top-3",
       "kind": "plant",
       "features": {
-        "position": "top-3",
-        "note": "Reddish branching root under a small green lobed leaf."
+        "colour": "mixed",
+        "description": "Bulbous crosshatched root with long divided lower strands and a round green head."
       },
       "label": "f89r1.4"
     },
@@ -35,53 +44,71 @@
       "id": "top-4",
       "kind": "plant",
       "features": {
-        "position": "top-4",
-        "note": "Very long curved tan and green root ending near a small green leaf."
+        "colour": "mixed",
+        "description": "Very long brown root curves across upper right, with narrow side rootlets and green leaves at its ends."
       },
       "label": "f89r1.5"
     },
     {
-      "id": "middle-1",
+      "id": "mid-jar",
+      "kind": "jar",
+      "features": {
+        "colour": "red",
+        "description": "Red oval vessel with pale cap and foot."
+      },
+      "label": "f89r1.11"
+    },
+    {
+      "id": "mid-1",
       "kind": "plant",
       "features": {
-        "position": "middle-1",
-        "note": "Striped bulbous root with slender stem and a green leaf."
+        "colour": "mixed",
+        "description": "Striped bulb and long curved, finely lined root with green leaf on an upright stem."
       },
       "label": "f89r1.12"
     },
     {
-      "id": "middle-2",
-      "kind": "plant",
+      "id": "mid-2",
+      "kind": "root",
       "features": {
-        "position": "middle-2",
-        "note": "Pale branching root with thin curling branches."
+        "colour": "brown",
+        "description": "Pale branching strands beneath an upright stem, adjacent to the striped root; possible connection is uncertain."
       },
       "label": "f89r1.13"
     },
     {
-      "id": "middle-3",
-      "kind": "plant",
+      "id": "mid-3",
+      "kind": "root",
       "features": {
-        "position": "middle-3",
-        "note": "Long tan looped root across right side with a tall narrow green leaf."
+        "colour": "brown",
+        "description": "Large long U-shaped root with pale stripes and several thin strands at the right."
       },
       "label": "f89r1.14"
+    },
+    {
+      "id": "bottom-jar",
+      "kind": "jar",
+      "features": {
+        "colour": "mixed",
+        "description": "Tall red and cream decorated vessel assembly with round spotted upper section and pale foot."
+      },
+      "label": "f89r1.24"
     },
     {
       "id": "bottom-1",
       "kind": "plant",
       "features": {
-        "position": "bottom-1",
-        "note": "Split brown root and small green lobed leaves at lower left."
+        "colour": "mixed",
+        "description": "Tan clustered tapering roots with a jagged green leaf or branch."
       },
       "label": "f89r1.25"
     },
     {
       "id": "bottom-2",
-      "kind": "plant",
+      "kind": "root",
       "features": {
-        "position": "bottom-2",
-        "note": "Broad radial cluster of long pale brown roots."
+        "colour": "brown",
+        "description": "Several long reddish curved roots descend from a single crown."
       },
       "label": "f89r1.26"
     },
@@ -89,40 +116,10 @@
       "id": "bottom-3",
       "kind": "plant",
       "features": {
-        "position": "bottom-3",
-        "note": "Large divided tan root with clustered green leaves and a long green leaf."
+        "colour": "mixed",
+        "description": "Large pale branching root with green oval clusters and a long green leaf above."
       },
       "label": "f89r1.27"
-    },
-    {
-      "id": "vessel-1",
-      "kind": "jar",
-      "features": {
-        "colour": "mixed",
-        "position": "left-1",
-        "note": "Upper left ornate banded pale vessel with red and green accents."
-      },
-      "label": null
-    },
-    {
-      "id": "vessel-2",
-      "kind": "jar",
-      "features": {
-        "colour": "mixed",
-        "position": "left-2",
-        "note": "Middle left red oval vessel on pale foot."
-      },
-      "label": null
-    },
-    {
-      "id": "vessel-3",
-      "kind": "jar",
-      "features": {
-        "colour": "mixed",
-        "position": "left-3",
-        "note": "Lower left ornate red, pale and green vessel with circular central section."
-      },
-      "label": null
     }
   ]
 }
